@@ -141,7 +141,9 @@ class Registry(Generic[K, V, P]):
         self,
         key: K,
         obj: V,
-        help: Optional[Union[str, Callable[["Registry[K, V, P]", Optional[K]], str]]] = None,
+        help: Optional[
+            Union[str, Callable[["Registry[K, V, P]", Optional[K]], str]]
+        ] = None,
         info: Optional[P] = None,
         override_existing: bool = False,
     ) -> None:
@@ -170,7 +172,9 @@ class Registry(Generic[K, V, P]):
         key: K,
         module_name: str,
         member_name: Optional[str],
-        help: Optional[Union[str, Callable[["Registry[K, V, P]", Optional[K]], str]]] = None,
+        help: Optional[
+            Union[str, Callable[["Registry[K, V, P]", Optional[K]], str]]
+        ] = None,
         info: Optional[P] = None,
         override_existing: bool = False,
     ) -> None:
@@ -211,7 +215,9 @@ class Registry(Generic[K, V, P]):
     def _add_help_and_info(
         self,
         key: K,
-        help: Optional[Union[str, Callable[["Registry[K, V, P]", Optional[K]], str]]] = None,
+        help: Optional[
+            Union[str, Callable[["Registry[K, V, P]", Optional[K]], str]]
+        ] = None,
         info: Optional[P] = None,
     ) -> None:
         """Add the help and information about this key."""

@@ -59,7 +59,9 @@ def get_named_object(module_name: str, member_name: Optional[str] = None) -> Any
     return obj
 
 
-def calc_parent_name(module_name: str, member_name: Optional[str] = None) -> tuple[str, Optional[str], str]:
+def calc_parent_name(
+    module_name: str, member_name: Optional[str] = None
+) -> tuple[str, Optional[str], str]:
     """Determine the 'parent' of a given dotted module name and (optional)
     member name.
 
