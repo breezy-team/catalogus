@@ -17,7 +17,7 @@
 """General Python convenience functions."""
 
 import sys
-from typing import Any, Optional, Union
+from typing import Any, Optional
 
 
 def get_named_object(module_name: str, member_name: Optional[str] = None) -> Any:

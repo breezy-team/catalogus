@@ -157,7 +157,7 @@ class TestRegistry(unittest.TestCase):
                 ("three", "generic help for three"),
                 ("two", "help text for two"),
             ],
-            sorted((key, a_registry.get_help(key)) for key in a_registry.keys()),
+            sorted((key, a_registry.get_help(key)) for key in a_registry),
         )
 
         # We don't know what order it was called in, but we should get
@@ -197,7 +197,7 @@ class TestRegistry(unittest.TestCase):
                 ("three", ["a", "list"]),
                 ("two", 2),
             ],
-            sorted((key, a_registry.get_info(key)) for key in a_registry.keys()),
+            sorted((key, a_registry.get_info(key)) for key in a_registry),
         )
 
     def test_get_prefix(self):
