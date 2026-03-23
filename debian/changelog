@@ -1,5 +1,5 @@
-catalogus (0.1.0-1) UNRELEASED; urgency=low
+python-catalogus (0.1.0-1) UNRELEASED; urgency=low
 
   * Initial release.
 
- -- Jelmer Vernooĳ <jelmer@debian.org>  Mon, 23 Mar 2026 15:59:24 +0000
+ -- Jelmer Vernooĳ <jelmer@debian.org>  Mon, 23 Mar 2026 16:01:22 +0000
