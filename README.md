@@ -27,13 +27,13 @@ from catalogus import Registry
 my_registry = Registry()
 
 # Register objects directly
-my_registry.register('item1', some_object)
+my_registry.register("item1", some_object)
 
 # Register with lazy loading
-my_registry.register_lazy('item2', 'my.module', 'MyClass')
+my_registry.register_lazy("item2", "my.module", "MyClass")
 
 # Retrieve objects
-obj = my_registry.get('item1')
+obj = my_registry.get("item1")
 ```
 
 ## Features
